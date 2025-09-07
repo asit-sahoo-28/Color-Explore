@@ -1,0 +1,43 @@
+
+
+const colorData = {
+  aliceblue: "#f0f8ff",
+  antiquewhite: "#faebd7",
+  aqua: "#00ffff",
+  aquamarine: "#7fffd4",
+  azure: "#f0ffff",
+  beige: "#f5f5dc",
+  bisque: "#ffe4c4",
+  black: "#000000",
+  blue: "#0000ff",
+  brown: "#a52a2a",
+  coral: "#ff7f50",
+  crimson: "#dc143c",
+  cyan: "#00ffff",
+  darkblue: "#00008b",
+  darkcyan: "#008b8b",
+  darkgray: "#a9a9a9",
+  darkgreen: "#006400",
+  darkred: "#8b0000",
+  gold: "#ffd700",
+  gray: "#808080",
+  green: "#008000",
+  hotpink: "#ff69b4",
+  indigo: "#4b0082",
+  lightgray: "#d3d3d3",
+  lime: "#00ff00",
+  magenta: "#ff00ff",
+  navy: "#000080",
+  olive: "#808000",
+  orange: "#ffa500",
+  pink: "#ffc0cb",
+  purple: "#800080",
+  red: "#ff0000",
+  silver: "#c0c0c0",
+  teal: "#008080",
+  violet: "#ee82ee",
+  white: "#ffffff",
+  yellow: "#ffff00"
+};
+
+export default colorData;
